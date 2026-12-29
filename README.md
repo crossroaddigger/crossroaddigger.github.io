@@ -4,6 +4,10 @@ The Crossroad Digger record collection: CDs, LPs, music films and books.
 
 This site is generated; edit the source data, not index.html.
 
+### Plain black and white layout (added by hand, December 2026)
+
+The layout of `index.html` was rewritten by hand outside the generator: one font, black, white and grey, plain lists, no illustrations. Rebuilding with the old generator would bring back the old look, so port the `<style>` block, the markup and the list rendering (`rowHTML`) to the generator first.
+
 ### Japanese (added by hand, outside the generator)
 
 Japanese (日本語) lives in `i18n/ja.js`, not in the generated `I18N` table, so it survives a rebuild. When regenerating `index.html`, keep these two things or Japanese disappears:
