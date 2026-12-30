@@ -2,7 +2,6 @@
    index.html doit garder <script src="i18n/ja.js"></script> et le crochet MB_EXTRA juste après const I18N. Clés = textes source français. */
 window.MB_EXTRA=window.MB_EXTRA||{};
 window.MB_EXTRA.ja={name:"日本語",loc:"ja-JP",t:{
-"La collection de Crossroad Digger": "Crossroad Diggerのコレクション",
 "Langue": "言語",
 "Studio radio": "ラジオスタジオ",
 "Écouter les playlists du jour sur Spotify": "Spotifyで毎日のプレイリストを聴く",
@@ -244,8 +243,9 @@ window.MB_EXTRA.ja={name:"日本語",loc:"ja-JP",t:{
 "Cachés dans les CD": "CDに隠れた映像",
 "Un nouveau mix chaque jour, accordé à la saison et aux fêtes. Chaque titre s'ouvre sur Spotify ou YouTube.": "季節と祝日に合わせて、毎日新しいミックスを。各曲はSpotifyかYouTubeで開きます。",
 "☕ Offrez-moi un café": "☕ コーヒーをおごる",
+"Offrez-moi un café": "コーヒーをおごる",
 "Vous aimez ces playlists ? Un petit café aide à garder le juke-box allumé.": "このプレイリスト、気に入りましたか？ 一杯のコーヒーがジュークボックスの灯りを守ります。",
-"Mellow Box, la collection de Crossroad Digger. Les étoiles (1 à 5) reflètent la réputation générale des albums ; les textes sont des notes d'amateur, sans prétention d'exhaustivité.": "Mellow Box、Crossroad Diggerのコレクション。星（1〜5）は各アルバムの一般的な評判を表しています。文章はアマチュアのメモであり、網羅性を目指したものではありません。",
+"Mellow Box. Les étoiles (1 à 5) reflètent la réputation générale des albums ; les textes sont des notes d'amateur, sans prétention d'exhaustivité.": "Mellow Box。星（1〜5）は各アルバムの一般的な評判を表しています。文章はアマチュアのメモであり、網羅性を目指したものではありません。",
 "Si les playlists et le juke-box vous plaisent, vous pouvez m'offrir un café.": "プレイリストやジュークボックスを楽しんでいただけたら、コーヒーを一杯おごってください。",
 "{n} disques.": "{n}枚。",
 "Hit-parade": "ヒット・パレード",
